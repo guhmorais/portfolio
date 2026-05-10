@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Meta tags para HTML5 -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio | Gustavo Morais</title>
+  <!-- Importação de fontes externas via Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark-theme">
+
+  <!-- =============================================
+       CABEÇALHO / MENU DE NAVEGAÇÃO FIXO
+  ============================================= -->
+  <header id="header">
+    <div class="header-inner">
+      <!-- Logo / nome portfólio -->
+      <a class="logo" href="#sobre">GM<span>.</span></a>
+
+      <!-- Botão hamburguer controlado via JS para dispositivos móveis -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Menu de navegação principal com âncoras para cada seção -->
+      <nav id="mainNav">
+        <ul>
+          <li><a href="#sobre" class="nav-link active">Sobre mim</a></li>
+          <li><a href="#formacao" class="nav-link">Formação</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botão para alternar entre tema claro/escuro -->
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+        <span class="theme-icon" id="themeIcon">☀️</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =============================================
+       SOBRE MIM
+       Informações pessoais, apresentação.
+  ============================================= -->
+  <section id="sobre" class="section">
+    <div class="container">
+      <div class="sobre-grid">
+
+        <!-- Lado esquerdo: imagem e dados rápidos -->
+        <div class="sobre-visual">          
+            <div class="foto_container">
+              <img src="assets/foto_perfil.jpg" class="foto_perfil" alt="Minha foto de perfil">
+            </div>
+
+          <!-- Informações de contato rápido -->
+          <div class="quick-info">
+            <div class="info-item">
+              <span class="info-label">Localização</span>
+              <span class="info-value">Centralina, MG</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">E-mail</span>
+              <span class="info-value">gustavocarvalhomorais@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Disponível para</span>
+              <span class="info-value">Análise de Dados / BI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lado direito: texto de apresentação -->
+        <div class="sobre-content">
+          <p class="section-label">Olá, eu sou</p>
+          <h1 class="hero-title">Gustavo Morais<span class="accent">.</span></h1>
+          <h2 class="hero-sub">Cientista de Dados em formação</h2>
+
+          <p class="sobre-text">
+            Profissional  na área de Dados e Tecnologia, com foco em análise, organização e visualização de informações para apoio à tomada de decisão.
+Tenho experiência com tratamento de dados, criação de dashboards e relatórios analíticos, transformando dados em insights claros e estratégicos. Possuo perfil analítico, aprendizado rápido e forte orientação para resolução de problemas através de dados.
+Busco oportunidades para aplicar e evoluir minhas habilidades em ambientes orientados a dados, contribuindo com melhorias contínuas e geração de valor para o negócio.
+          </p>
+          <p class="sobre-text">
+            Sou proativo, gosto de desafios e estou em constante aprendizado — acredito que cada projeto é uma oportunidade de evoluir como profissional e como pessoa.
+          </p>
+
+          <!-- Hobbies / interesses pessoais -->
+          <div class="hobbies">
+            <h3 class="hobbies-title">Interesses &amp; Hobbies</h3>
+            <div class="hobbies-grid">
+              <div class="hobby-card">
+                <span class="hobby-icon">💻</span>
+                <span>Programação</span>
+              </div>
+              <div class="hobby-card">
+                <span class="hobby-icon">🎮</span>
+                <span>Games</span>
+              </div>
+              <div class="hobby-card">
+                <span class="hobby-icon">📚</span>
+                <span>Leitura</span>
+              </div>
+              <div class="hobby-card">
+                <span class="hobby-icon">🎵</span>
+                <span>Música</span>
+              </div>
+              <div class="hobby-card">
+                <span class="hobby-icon">🏃</span>
+                <span>Esporte</span>
+              </div>
+              <div class="hobby-card">
+                <span class="hobby-icon">✈️</span>
+                <span>Viagens</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Botão de download do currículo -->
+          <a href="assets/analista_de_dados_Gustavo.pdf" download class="btn-primary">
+              Baixe meu currículo
+          </a>
+
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       FORMAÇÃO
+       Educação, cursos e idiomas
+  ============================================= -->
+  <section id="formacao" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Minha trajetória</p>
+        <h2 class="section-title">Formação<span class="accent">.</span></h2>
+      </div>
+
+      <div class="formacao-grid">
+
+        <!-- Coluna esquerda: educação -->
+        <div class="formacao-col">
+          <h3 class="col-title">
+            <span class="col-icon">🎓</span> Educação
+          </h3>
+
+          <!-- Cada item de formação como linha do tempo -->
+          <div class="timeline">
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-period">2025 – Cursando</span>
+                <h4 class="timeline-title">Ciência de Dados</h4>
+                <p class="timeline-institution">UNINTER – Centro Universitário Internacional</p>
+                <p class="timeline-desc">Graduação tecnológica com foco em fundamentos de estatística e probabilidade, programação e estrutura de dados, computação em nuvem, inteligência artificial, aprendizado de máquina, big data, segurança da informação e gestão orientada por dados.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-period">2021 – 2022</span>
+                <h4 class="timeline-title">Nanodegree, Desenvolvimento Web</h4>
+                <p class="timeline-institution">Gama Academy</p>
+                <p class="timeline-desc">Atividades e grupos: Javascript, NodeJS, CSS, HTML, Git, React, MySQL
+                                        Formação em Desenvolvimento Full Stack.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Coluna direita: cursos e idiomas -->
+        <div class="formacao-col">
+          <h3 class="col-title">
+            <span class="col-icon">📜</span> Cursos &amp; Certificações
+          </h3>
+
+          <div class="cursos-list">
+            <div class="curso-item">
+              <div class="curso-badge">JS</div>
+              <div class="curso-info">
+                <span class="curso-nome">JavaScript, TS, React</span>
+                <span class="curso-org">Gama Academy</span>
+              </div>
+            </div>
+            <div class="curso-item">
+              <div class="curso-badge">AD</div>
+              <div class="curso-info">
+                <span class="curso-nome">Análise de Dados</span>
+                <span class="curso-org">#Treinamentos - 2025</span>
+              </div>
+            </div>
+            <div class="curso-item">
+              <div class="curso-badge">Excel</div>
+              <div class="curso-info">
+                <span class="curso-nome">Excel e Power BI Avançado</span>
+                <span class="curso-org">#Treinamentos · 2025 - 2026</span>
+              </div>
+            </div>
+            <div class="curso-item">
+              <div class="curso-badge">SQL</div>
+              <div class="curso-info">
+                <span class="curso-nome">Banco de Dados com MySQL</span>
+                <span class="curso-org">#Treinamentos · 2026</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Idiomas com barra de proficiência -->
+          <h3 class="col-title" style="margin-top: 2.5rem;">
+            <span class="col-icon">🌐</span> Idiomas
+          </h3>
+
+          <div class="idiomas-list">
+            <div class="idioma-item">
+              <div class="idioma-header">
+                <span class="idioma-nome">Português</span>
+                <span class="idioma-nivel">Nativo</span>
+              </div>
+              <!-- Barra de progresso animada via CSS + data-width controlado por JS -->
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="100"></div>
+              </div>
+            </div>
+            <div class="idioma-item">
+              <div class="idioma-header">
+                <span class="idioma-nome">Inglês</span>
+                <span class="idioma-nivel">Intermediário</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="60"></div>
+              </div>
+            </div>
+            <div class="idioma-item">
+              <div class="idioma-header">
+                <span class="idioma-nome">Espanhol</span>
+                <span class="idioma-nivel">Básico</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-width="30"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SEÇÃO 3: PORTFÓLIO
+       Projetos ficticios para compor o portfólio, com links para GitHub.
+  ============================================= -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Meus trabalhos</p>
+        <h2 class="section-title">Portfólio<span class="accent">.</span></h2>
+      </div>
+
+      <!-- Grade de projetos -->
+      <div class="portfolio-grid">
+
+        <!-- Card de projeto 1 -->
+        <article class="project-card">
+          <div class="project-thumb project-thumb--1">
+            <img
+             src="assets/banco_de_horas.png"
+             alt="Sistema Banco de Horas"
+             class="project-thumb-img"
+            >
+            <span class="project-tag">TypeScript</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">BANCO DE HORAS</h3>
+            <p class="project-desc">Sistema de gerenciamento de horas trabalhadas e análise de desempenho para RH</p>
+            <div class="project-links">
+              <button class="btn-outline" type="button">
+                Repositório privado por política da empresa 
+              </button>
+              <a href="https://github.com/guhmorais" class="btn-ghost" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card de projeto 2 -->
+        <article class="project-card">
+          <div class="project-thumb project-thumb--2">
+            <span class="project-tag">HTML · CSS · JS</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Calculadora IMC</h3>
+            <p class="project-desc">Calculadora funcional desenvolvida com React, para calcular IMC.</p>
+            <div class="project-links">
+              <a href="https://github.com/guhmorais/calculadora-imc-reactJS" class="btn-outline" target="_blank" rel="noopener">Ver projeto</a>
+              <a href="https://github.com/guhmorais/calculadora-imc-reactJS" class="btn-ghost" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card de projeto 3 -->
+        <article class="project-card">
+          <div class="project-thumb project-thumb--3">
+            <img
+             src="assets/divergencias.png"
+             alt="Divergencias RH"
+             class="project-thumb-img"
+            >
+            <span class="project-tag">HTML · CSS · TypeScript</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Divergencias RH</h3>
+            <p class="project-desc">Sistema criado para analisar as divergencias de ponto de colaboradores e gerar relatórios.</p>
+            <div class="project-links">
+              <button class="btn-outline" type="button">
+                Repositório privado por política da empresa 
+              </button>
+              <a href="https://github.com/guhmorais" class="btn-ghost" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card de projeto 4 -->
+        <article class="project-card">
+          <div class="project-thumb project-thumb--4">
+            <span class="project-tag">HTML · CSS · JavaScript</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Projeto para ONG</h3>
+            <p class="project-desc">Projeto desenvolvido para uma ONG, com foco em divulgar suas atividades e facilitar o engajamento da comunidade.</p>
+            <div class="project-links">
+              <a href="https://www.projetomaisamorsp.ong.br/" class="btn-ghost" target="_blank" rel="noopener">Visitar site</a>
+              <a href="https://github.com/guhmorais/ONG_Mais_Amor_SP" class="btn-ghost" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Link para perfil completo no GitHub -->
+      <div class="portfolio-footer">
+        <a href="https://github.com/guhmorais" class="btn-primary" target="_blank" rel="noopener">
+          Ver todos no GitHub →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SEÇÃO 4: CONTATO
+       Formulário com validação em JS
+  ============================================= -->
+  <section id="contato" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Fale comigo</p>
+        <h2 class="section-title">Contato<span class="accent">.</span></h2>
+      </div>
+
+      <div class="contato-grid">
+
+        <!-- Informações de contato -->
+        <div class="contato-info">
+          <p class="contato-intro">Estou disponível para projetos freelance, estágios e oportunidades de trabalho. Entre em contato!</p>
+
+          <div class="contato-items">
+            <div class="contato-item">
+              <span class="contato-icon">📧</span>
+              <div>
+                <span class="contato-label">E-mail</span>
+                <a href="mailto:gustavocarvalhomorais@gmail.com" class="contato-value">gustavocarvalhomorais@gmail.com</a>
+              </div>
+            </div>
+            <div class="contato-item">
+              <span class="contato-icon">💼</span>
+              <div>
+                <span class="contato-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/guh-morais/" class="contato-value" target="_blank" rel="noopener">linkedin.com/in/guh-morais</a>
+              </div>
+            </div>
+            <div class="contato-item">
+              <span class="contato-icon">🐙</span>
+              <div>
+                <span class="contato-label">GitHub</span>
+                <a href="https://github.com/guhmorais" class="contato-value" target="_blank" rel="noopener">github.com/guhmorais</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulário de contato com validação JS -->
+        <div class="form-wrapper">
+          <form id="contactForm" novalidate>
+
+            <!-- Campo: Nome -->
+            <div class="form-group">
+              <label for="nome" class="form-label">Nome completo</label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                class="form-input"
+                placeholder="Seu nome"
+                autocomplete="name"
+              />
+              <!-- Mensagem de erro exibida via JS -->
+              <span class="form-error" id="nomeError"></span>
+            </div>
+
+            <!-- Campo: E-mail -->
+            <div class="form-group">
+              <label for="email" class="form-label">E-mail</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                placeholder="seuemail@exemplo.com"
+                autocomplete="email"
+              />
+              <span class="form-error" id="emailError"></span>
+            </div>
+
+            <!-- Campo: Mensagem -->
+            <div class="form-group">
+              <label for="mensagem" class="form-label">Mensagem</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                class="form-input form-textarea"
+                placeholder="Escreva sua mensagem aqui..."
+                rows="5"
+              ></textarea>
+              <span class="form-error" id="mensagemError"></span>
+            </div>
+
+            <!-- Botão de envio -->
+            <button type="submit" class="btn-primary btn-full">
+              Enviar mensagem →
+            </button>
+
+          </form>
+
+          <!-- Modal de confirmação de envio (exibido via JS após sucesso) -->
+          <div class="modal-overlay" id="modalOverlay">
+            <div class="modal-box">
+              <div class="modal-icon">✅</div>
+              <h3 class="modal-title">Mensagem enviada!</h3>
+              <p class="modal-text">Obrigado pelo contato. Responderei em breve.</p>
+              <button class="btn-primary" id="modalClose">Fechar</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       RODAPÉ
+  ============================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Desenvolvido por <strong>Gustavo Morais</strong> &copy; 2026 · Feito com HTML5, CSS3 e JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- Arquivo JavaScript externo com toda a lógica interativa -->
+  <script src="script.js"></script>
+</body>
+</html>
